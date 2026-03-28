@@ -1,0 +1,3 @@
+name: sentinel-ai-soc
+description: Human-AI SOC Environment for security threat response
+entry_point: environment:SecurityEnv
